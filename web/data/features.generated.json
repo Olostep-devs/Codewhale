@@ -2,7 +2,7 @@
   "format": "codewhale.features.v1",
   "source": {
     "path": "docs/features.toml",
-    "sha256": "47f4eca9ca92ad47bc801b6af193dd4ece65acdda0611e7c3d71bb756451c8f5"
+    "sha256": "5743792f42007f516c995fd3bd36cecd03470bbb5883f510cbef8e935d3bd2e9"
   },
   "features": [
     {
@@ -167,7 +167,7 @@
     {
       "id": "mcp-security-hardening",
       "name": "MCP security hardening",
-      "summary": "Project servers need approval. Codewhale filters unsafe names and metadata and limits OAuth to HTTPS or loopback.",
+      "summary": "Project servers need approval. Filters unsafe names and metadata, refuses used names, limits OAuth to HTTPS or loopback.",
       "status": "stable",
       "surfaces": {
         "tui": "stable",
